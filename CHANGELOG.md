@@ -2,6 +2,26 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.282 – Hybride Konstruktion: Freiform + gefräste Features
+
+„Hybrid konstruieren“ (Reiter Datei) baut Teile, die aus einem Freiform- oder Gusskörper mit gefrästen Features bestehen: Die Freiform wird als exakter Volumenkörper gebaut, danach werden die erkannten gefrästen Außen-Planflächen exakt plan geschnitten (ein Schnitt bleibt nur, wenn die Abweichung nicht schlechter wird) und die Bohrungen exakt geschnitten. Die Offline-KI erkennt hybride Teile als eigene Klasse (mit zusätzlichen Beispielteilen trainiert). „Automatisch konstruieren“ wählt den Weg selbst: reine Freiform → organisch, Freiform mit gefrästen Features → hybrid, Gussgehäuse mit vielen bearbeiteten Flächen und Bohrungen → parametrischer Guss-Weg.
+
+## 1.3.281 – Organische Teile: eigenes Regelwerk und nachtrainierte KI
+
+Die Offline-KI kennt jetzt die Teileklasse „organisch/Freiform“ (Griffe, Krümmer, Schalen, modellierte Formen) und wurde dafür mit zusätzlichen Beispielteilen nachtrainiert. „Organisch konstruieren“ (Reiter Datei, auch automatisch aus „Automatisch konstruieren“, wenn die KI ein organisches Teil erkennt) wertet den Scan aus – Anteil exakter Grundformen, ebene Stirnflächen, Symmetrie, offene Ränder, Bohrungen – und stellt die Freiform danach ein: Netzdichte aus der Fläche, Zieltoleranz 0,15 mm mit automatischem Verdichten, Grundformen und Stirnflächen exakt, symmetrisches Netz, große zusammengefasste Flächen (damit Bohren und Boolesch später schnell bleiben). Danach wird exaktes CAD gebaut, erkannte Bohrungen werden exakt nachgeschnitten und die Abweichung gemeldet. Die angewandten Regeln erscheinen im Assistenten.
+
+## 1.3.280 – Flächen: Nähte, Übergang am Scan, Füllfläche, gezielt verfeinern, Spiegeln
+
+„Alle Nähte angleichen“ findet zwischen den angehakten NURBS-Flächen alle aneinanderstoßenden Ränder und gleicht sie in einem Schritt tangenten- oder krümmungsstetig an (Rechtsklick: G2). „Übergang am Scan“ legt eine Übergangsfläche zwischen zwei Flächen und passt ihr Inneres an den Scan an, ohne die Stetigkeit an den Rändern zu verlieren – der Radius wird dabei vom Scan gemessen und angezeigt, auch wenn er sich verändert. „Füllfläche“ schließt ein Loch zwischen drei bis sechs Flächenrändern, etwa die Ecke, an der drei Verrundungen zusammenlaufen, glatt an die Nachbarn. „Gezielt verfeinern“ fügt nur dort Kontrollpunkte ein, wo die Fläche die Zieltoleranz überschreitet, und lässt die Ränder in Ruhe. „Spiegeln (glatte Naht)“ legt den Rand an der Symmetrieebene exakt in die Ebene, richtet die Fläche dort senkrecht aus und spiegelt sie – die Mittelnaht ist ohne Knick. Anschließend macht „Flächen verbinden“ daraus einen geschlossenen Körper.
+
+## 1.3.279 – NURBS: randgetreu, Flächentyp erkennen, Glätte-Regler
+
+NURBS-Flächen aus einer Scan-Auswahl folgen jetzt standardmäßig dem Rand der Auswahl („Form: randgetreu“): Das Kontrollnetz wird als vierseitiger Patch zwischen die Randkurven gespannt, der Rand liegt genau auf dem Scan, nur das Innere wird gefittet – keine Überstände und keine Wellen an den Rändern mehr. „Flächentyp erkennen“ prüft vorher, ob die Auswahl eigentlich eine Ebene, ein Zylinder, Kegel oder eine Kugel ist (dann exakte Grundform) oder eine Extrusionsfläche (dann einfache NURBS mit wenigen Kontrollpunkten); nur echte Freiform wird frei gefittet. Mit dem Regler „Glätte“ stellt man die gewählte Fläche live zwischen genau und glatt ein – Abweichung und Biegeenergie erscheinen sofort, bei eingeschalteter Krümmungsanalyse auch die Farben.
+
+## 1.3.278 – Skizze: Mehrfachschnitt, Element an Scan anpassen, Konstruktionsabsicht prüfen
+
+Im Skizzenfenster mittelt „Mehrfachschnitt“ sieben parallele Schnitte zu einer rauscharmen Kontur, bevor gefittet wird, und meldet, ob das Profil über die Tiefe gleich bleibt (sonst nicht einfach extrudieren); Rechtsklick holt den Einzelschnitt zurück. „An Scan anpassen“ legt die gewählte Linie, den Bogen oder Kreis genau auf die Scan-Kontur – verbundene Nachbarn bleiben verbunden – und zeigt die Abweichung. „Absicht prüfen …“ listet erkannte Konstruktionsabsichten (waagrecht/senkrecht, gleich lang, konzentrisch, gleicher Radius, gerundete Maße) mit ihrer Abweichung zum Abhaken; übernommen wird nur, was angehakt ist.
+
 ## 1.3.277 – Update-Hinweis, Schrauben und Muttern erkennen
 
 3DSRE prüft beim Start (höchstens alle 6 Stunden) auf GitHub, ob es eine neuere Version gibt, und zeigt dann unten rechts einen Hinweis mit Download-Link; „Nach Updates suchen“ im Reiter Datei prüft sofort. Neu bei Erkennen: „Schraube/Mutter“ vermisst Sechskantschrauben und -muttern (Schlüsselweite, Kopfhöhe, Schaft, Länge), ordnet ISO 4017 bzw. ISO 4032 (M3–M30) zu und baut das Normteil vereinfacht nach.

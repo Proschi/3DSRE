@@ -23,8 +23,8 @@ Die Testversion ist frei; die Vollversion wird über einen Freischalt-Code aktiv
 
 - **Scan aufbereiten:** Ausrichten (3-2-1, automatisch), Löcher schließen, Glätten, Ausdünnen, mehrere Scans zusammenführen, Scan in Einzelteile trennen
 - **Parametrisch nachbauen:** Schnitt-Skizzen mit Bedingungen, Extrusion, Rotation, Bohrungen mit Normgrößen, Gewinde, Muster, Verrundungen
-- **Freiform & NURBS:** automatische Freiform mit Zieltoleranz, NURBS-Flächen mit Glätten, Zebra- und Krümmungsanalyse, Übergangs-Check
-- **KI:** Autopilot baut das Teil selbstständig nach und prüft die Genauigkeit; Offline-KI erkennt Teiletyp und Flächenklassen und lernt aus Korrekturen
+- **Freiform & NURBS:** automatische Freiform mit Zieltoleranz, organische und hybride Teile automatisch (Freiform + exakte Planflächen und Bohrungen), randgetreue NURBS-Flächen, Flächentyp erkennen, Nähte angleichen, Übergang am Scan, Füllfläche, gezielt verfeinern, Zebra- und Krümmungsanalyse
+- **KI:** Autopilot baut das Teil selbstständig nach und prüft die Genauigkeit; Offline-KI erkennt Teiletyp (auch organisch und hybrid) und Flächenklassen und lernt aus Korrekturen
 - **Spezialwerkzeuge:** Zahnrad, Keilwelle, Feder, Kugellager (DIN 625), Schrauben/Muttern (ISO 4017/4032), Rohteil mit Aufmaß, Trennebene, Wände verstärken, Rohr-Biegetabelle (LRA)
 - **Prüfen:** Abweichung Scan ↔ CAD (auch auf der Grafikkarte), Prüfplan, Erstmusterprüfbericht nach VDA 2 / PPAP, Verschleiß, Rund-/Planlauf, Toleranzkette, Kollision
 - **Export:** STEP, STL, 3MF, DXF, Zeichnungen (PDF), Konstruktionsverlauf für FreeCAD, SolidWorks, Inventor
