@@ -1,0 +1,11 @@
+name: Funktionswunsch / Feature request
+description: Idee für ein neues Werkzeug oder eine Verbesserung
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: Was soll 3DSRE können?, description: "Möglichst mit einem Beispielteil oder Arbeitsablauf" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Wofür brauchen Sie das?, description: "Welches Problem löst es in Ihrer Arbeit?" }

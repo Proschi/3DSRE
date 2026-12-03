@@ -1,0 +1,22 @@
+name: Fehler melden / Bug report
+description: Etwas funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: 3DSRE-Version, description: "Steht in der Hilfe der App, z. B. 1.3.275", placeholder: "1.3.275" }
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes: { label: Betriebssystem, options: [Windows, macOS Apple Silicon, macOS Intel, Linux] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: Was ist passiert?, description: "Schritte, die zum Fehler führen, und was stattdessen erwartet war" }
+    validations: { required: true }
+  - type: input
+    id: scan
+    attributes: { label: Scan, description: "Format und ungefähre Größe (Dreiecke/Punkte), z. B. STL, 2 Mio. Dreiecke" }
+  - type: textarea
+    id: msg
+    attributes: { label: Meldung / Screenshot, description: "Statuszeile oder Fehlermeldung; Screenshots per Drag & Drop" }
