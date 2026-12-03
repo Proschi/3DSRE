@@ -25,7 +25,7 @@ Die Testversion ist frei; die Vollversion wird über einen Freischalt-Code aktiv
 - **Parametrisch nachbauen:** Schnitt-Skizzen mit Bedingungen, Extrusion, Rotation, Bohrungen mit Normgrößen, Gewinde, Muster, Verrundungen
 - **Freiform & NURBS:** automatische Freiform mit Zieltoleranz, NURBS-Flächen mit Glätten, Zebra- und Krümmungsanalyse, Übergangs-Check
 - **KI:** Autopilot baut das Teil selbstständig nach und prüft die Genauigkeit; Offline-KI erkennt Teiletyp und Flächenklassen und lernt aus Korrekturen
-- **Spezialwerkzeuge:** Zahnrad, Keilwelle, Feder, Rohteil mit Aufmaß, Trennebene, Wände verstärken
+- **Spezialwerkzeuge:** Zahnrad, Keilwelle, Feder, Kugellager (DIN 625), Rohteil mit Aufmaß, Trennebene, Wände verstärken, Rohr-Biegetabelle (LRA)
 - **Prüfen:** Abweichung Scan ↔ CAD (auch auf der Grafikkarte), Prüfplan, Erstmusterprüfbericht nach VDA 2 / PPAP, Verschleiß, Rund-/Planlauf, Toleranzkette, Kollision
 - **Export:** STEP, STL, 3MF, DXF, Zeichnungen (PDF), Konstruktionsverlauf für FreeCAD, SolidWorks, Inventor
 

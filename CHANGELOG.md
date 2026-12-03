@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.276 – Kugellager, Scan-Qualität, Rohr-Biegetabelle
+
+„Kugellager“ misst Innen-Ø, Außen-Ø und Breite, ordnet die Normgröße nach DIN 625 zu (z. B. 6204) und baut den Ring. „Scan-Qualität“ bewertet den Scan vor dem Modellieren: Punktabstand, Rauschen, empfohlene Toleranz, offene Ränder und Netzfehler – die KI nutzt die empfohlene Toleranz als Ziel. „Biegetabelle“ erzeugt aus der Rohr-Mittellinie die LRA-Tabelle für CNC-Biegemaschinen (gerade Länge, Drehung, Biegewinkel) und die gestreckte Länge.
+
 ## 1.3.275 – Werkzeug-Paket: Zahnrad, Keilwelle, Feder, Scan trennen, Rohteil, Trennebene, Wände verstärken, Verschleiß, Rundlauf, Toleranzkette, Maß-Assistent
 
 Im Reiter Analyse gibt es drei neue Gruppen. Erkennen & Nachbauen: „Zahnrad“ vermisst Zähnezahl, Modul (auf Normmodul gerundet), Kopf-/Fußkreis, Breite und Bohrung und baut ein exaktes Evolventen-Zahnrad; „Keilwelle“ bestimmt Keilzahl und Durchmesser mit DIN-ISO-14-Größe bzw. DIN-5480-Näherung; „Feder“ misst Draht, Windung, Steigung und Windungszahl und baut die Feder; „Scan trennen“ zerlegt einen Scan mit mehreren Teilen. Fertigung: „Rohteil“ legt das Fertigteil mit Aufmaß rundum an, „Trennebene“ sucht die Entformrichtung mit den wenigsten Hinterschnitten, „Wände verstärken“ bringt dünne Wände des Netzes auf eine Mindeststärke. Prüfen: „Verschleiß“ zeigt fehlendes Material gegenüber dem CAD-Neuzustand mit Volumen und tiefsten Zonen, „Rundlauf“ misst Rund- und Planlauf zur Wellenachse, „Toleranzkette“ rechnet Worst Case und statistisch, der „Maß-Assistent“ schlägt nach zwei Klicks passende Maße vor und übernimmt sie in den Prüfplan. Zahnrad, Keilwelle und Feder erwarten ein achsparallel ausgerichtetes Teil.
