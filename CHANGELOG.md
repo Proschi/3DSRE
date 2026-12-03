@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.277 – Update-Hinweis, Schrauben und Muttern erkennen
+
+3DSRE prüft beim Start (höchstens alle 6 Stunden) auf GitHub, ob es eine neuere Version gibt, und zeigt dann unten rechts einen Hinweis mit Download-Link; „Nach Updates suchen“ im Reiter Datei prüft sofort. Neu bei Erkennen: „Schraube/Mutter“ vermisst Sechskantschrauben und -muttern (Schlüsselweite, Kopfhöhe, Schaft, Länge), ordnet ISO 4017 bzw. ISO 4032 (M3–M30) zu und baut das Normteil vereinfacht nach.
+
 ## 1.3.276 – Kugellager, Scan-Qualität, Rohr-Biegetabelle
 
 „Kugellager“ misst Innen-Ø, Außen-Ø und Breite, ordnet die Normgröße nach DIN 625 zu (z. B. 6204) und baut den Ring. „Scan-Qualität“ bewertet den Scan vor dem Modellieren: Punktabstand, Rauschen, empfohlene Toleranz, offene Ränder und Netzfehler – die KI nutzt die empfohlene Toleranz als Ziel. „Biegetabelle“ erzeugt aus der Rohr-Mittellinie die LRA-Tabelle für CNC-Biegemaschinen (gerade Länge, Drehung, Biegewinkel) und die gestreckte Länge.
