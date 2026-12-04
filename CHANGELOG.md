@@ -2,6 +2,66 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.290 – Grundform per Klick, Maussteuerung, Statusanzeige, Bericht kopieren
+
+### Grundform per Klick
+
+Bezug → „Per Klick“ (Taste G): Ein Klick auf eine Fläche des Scans erkennt Ebene, Zylinder, Kegel oder Kugel und passt sie als Vorschau an. Die Art lässt sich fest wählen, Shift+Klick nimmt weitere Bereiche dazu, „Bekannter Ø“ hält den Durchmesser auf dem Nennmaß. Enter oder Mittelklick legt das Element an.
+
+### Leichter einsteigen, Maus und Tasten
+
+Beim Laden fragt das Programm nach der Einheit, wenn ein Netz auffällig groß oder klein ist. Die Leiste hebt den nächsten sinnvollen Schritt hervor (abschaltbar). Ansicht → „Maus“ belegt die Maustasten wie im gewohnten CAD-Programm (z. B. „Mitte dreht“), das Mausrad lässt sich umkehren. Tasten 1–4 wechseln zwischen Drehen, Pinsel, Rechteck und Lasso, `[` und `]` ändern die Pinselgröße. Dateien lassen sich per Link öffnen (`?open=<Adresse>`).
+
+### Statusanzeige, Soll-Ist-Vergleich, Bericht
+
+Unten links steht immer Bereit, Arbeitet (mit Sekunden) oder Fehler; ein Klick auf „Fehler“ zeigt die Meldung erneut. Max- und Min-Wert der Abweichung stehen fest im Farbbalken, ein Klick fährt die Ansicht zur Stelle. Prüfen → „Bericht kopieren“ legt einen Kurzbericht mit Scan, Bezugselementen, Körpern, Maßen, Abweichung und Max/Min-Stelle in die Zwischenablage.
+
+### Zylinderkopf-Kanäle
+
+Ein Klick in einen Ventilast eines Einlasskanals baut jetzt Hauptkanal, beide Äste und die Übergänge getrennt – ohne Versatz an der Gabelung. Am Testkopf sank die Abweichung im Hauptkanal von 0,84 auf 0,22 mm (RMS), die größte von 7,5 auf 1,4 mm.
+
+## 1.3.289 – STL in CAD mit einem Klick, Smart-Auswahl, IGES-Export
+
+### Automatisch umwandeln
+
+Datei → „Automatisch umwandeln“ baut eine STL aus einem CAD-Programm als geschlossenen CAD-Körper neu auf: Ebenen, Zylinder, Kegel, Kugeln und Tori (Verrundungen) als exakte Flächen mit exakten Kanten; was keiner Grundfläche folgt, bleibt als Dreiecksfläche, der Körper ist immer geschlossen. Eine Umwandlungskarte färbt jede Fläche nach ihrer Art, „Vergleich“ zeigt Netz und CAD-Körper nebeneinander. Die Rechnung läuft im eigenen Kern-Prozess.
+
+### Smart-Auswahl, IGES, PTX
+
+Taste 5 oder Auswahl → „Smart“ wählt mit einem Klick die ganze Ebene, den Zylinder, Kegel, die Kugel oder den Torus und hält an Verrundungen an. Neu ist der Export als IGES 5.3 mit beschnittenen B-Spline-Flächen für ältere CAD- und CAM-Programme; PTX-Rasterscans werden direkt als Netz geladen.
+
+### Kanäle, Aufräumen, Englisch
+
+Zylinderkopf-Kanäle werden als glattes, fräsbares und nachträglich änderbares Modell gebaut (Formtreue, Glätte, Aufmaß, Stationen), Gabelungen als glatte Y-Form. Nach Befehlen bleiben keine Markierungen stehen, ein neues Teil startet in leerer Umgebung. Die englische Oberfläche ist vollständig übersetzt, auch Meldungen während der Arbeit und die Dateidialoge.
+
+## 1.3.288 – Zylinderkopf-Kanäle, befristete Freischaltung, Tastenkürzel
+
+### Zylinderkopf & Gussteile
+
+Reiter Rohr → „Zylinderkopf & Kanäle …“ führt durch Ausrichten, Kanäle, Bohrungen, Ausschneiden und STEP-Export. „Kanal per Klick“ verfolgt Ein-/Auslass-, Wasser- und Ölkanäle von einem Klick auf die Innenwand in beide Richtungen und passt jeden Querschnitt einzeln an (D-, Oval-, Rundquerschnitt). Gabelungen werden erkannt; Hauptteil, Ventilkanäle und Übergang entstehen als einzelne Körper.
+
+### Tastenkürzel, 3D-Maus, Freischaltung
+
+Taste ? zeigt alle Kürzel (Ansichten, Messen, Schnitt, Abweichung, Skizzenwerkzeuge). Für die 3D-Maus gibt es „Zoomen mit Drücken/Ziehen“ und „Hoch/Runter umkehren“. Neben der Vollversion gibt es befristete Freischalt-Codes für ein Gerät.
+
+### Korrekturen
+
+Rohrbögen werden wieder als echtes Rohr gebaut, Außengewinde M3–M20 zuverlässig geschnitten, Bohrungen behalten beim Neuberechnen ihre Richtung. Der Mehrkern-CAD-Kern ist standardmäßig aus (Einstellungen → Leistung). Die Claude-Erweiterung lässt sich auch unter macOS und Linux installieren.
+
+## 1.3.283 – Mehrkern-CAD-Kern, Rohr per Klick zuverlässiger
+
+### Mehrkern-CAD-Kern, schnellere Symmetriesuche
+
+Der CAD-Kern rechnet Boolesche Operationen (Vereinigen, Abziehen, Bohren, Gewinde) jetzt mit mehreren Prozessorkernen gleichzeitig – besonders spürbar bei Körpern mit vielen Flächen, etwa aus der automatischen Freiform. Der Mehrkern-Kern hat denselben Funktionsumfang wie der bisherige; startet er auf einem Rechner nicht, nimmt die App automatisch den bisherigen Kern. Die Statuszeile zeigt beim Laden „Mehrkern: n Threads“. Außerdem hängt die Symmetriesuche bei unsymmetrischen Teilen mit Millionen Dreiecken nicht mehr.
+
+### Rohr per Klick: findet Rohre zuverlässiger
+
+„Rohr per Klick“ und „Mittellinie per Klick“ finden das Rohr jetzt deutlich zuverlässiger: Die Richtung am Klickpunkt wird aus der Umgebung gemittelt statt aus einem einzelnen, oft verrauschten Dreieck; Scans mit nach innen zeigenden Normalen (z. B. gespiegelt exportierte STL-Dateien) werden erkannt und trotzdem verfolgt; zusätzlich schätzt die App Radius und Achse direkt aus der Krümmung um den Klickpunkt, auch wenn das Rohr nur halb gescannt ist. Große Schein-Kreise (etwa um ein ganzes Gehäuse) werden verworfen. Ein Klick in eine Bohrung verfolgt den Innendurchmesser.
+
+### Automatische Konstruktion: feineres Netz für Guss- und Hybridteile
+
+Guss- und Hybridteile mit vielen Details (z. B. Pumpengehäuse) bekommen bei der automatischen Konstruktion ein deutlich feineres Freiform-Netz, damit die Zieltoleranz eher erreicht wird.
+
 ## 1.3.282 – Hybride Konstruktion: Freiform + gefräste Features
 
 „Hybrid konstruieren“ (Reiter Datei) baut Teile, die aus einem Freiform- oder Gusskörper mit gefrästen Features bestehen: Die Freiform wird als exakter Volumenkörper gebaut, danach werden die erkannten gefrästen Außen-Planflächen exakt plan geschnitten (ein Schnitt bleibt nur, wenn die Abweichung nicht schlechter wird) und die Bohrungen exakt geschnitten. Die Offline-KI erkennt hybride Teile als eigene Klasse (mit zusätzlichen Beispielteilen trainiert). „Automatisch konstruieren“ wählt den Weg selbst: reine Freiform → organisch, Freiform mit gefrästen Features → hybrid, Gussgehäuse mit vielen bearbeiteten Flächen und Bohrungen → parametrischer Guss-Weg.
