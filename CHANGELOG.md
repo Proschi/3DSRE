@@ -2,6 +2,34 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.292 – Zusammenarbeit mit der KI, Parametrisch + NURBS, Symmetrie
+
+### KI und Nutzer modellieren gemeinsam
+
+Die KI legt vor dem Modellieren einen Bauplan an, den man ändern, ergänzen und freigeben kann. Unter „Absicht“ hält man die Konstruktionsabsicht fest (Symmetrie, Bezugsfläche, Toleranz, Normmaße); die KI richtet sich danach. Notizen am Modell können Aufträge an die KI sein und werden abgehakt. Die Fußzeile zeigt offene Punkte und den Anteil parametrischer Körper, der Verlauf färbt jeden Schritt nach seiner Abweichung zum Scan. Verwirft man einen Schritt der KI, schlägt sie ihn nicht wieder vor.
+
+### Parametrisch zuerst
+
+Datei → „Parametrisch + NURBS“ baut einen parametrischen Hüllkörper aus den Umrissen, setzt Bohrungen und Radien als Features und zieht freie Flächen als NURBS-Schnitte ab – Ergebnis ist ein gültiger Volumenkörper. Symmetrische Teile werden nur zur Hälfte konstruiert (doppelt symmetrische zu einem Viertel) und am Schluss gespiegelt. Die KI arbeitet in kleinen Schritten mit Kontrollen dazwischen und speichert nach fertigen Abschnitten selbstständig, die vorige Fassung bleibt als Sicherung daneben.
+
+### Konstruieren und Bedienung
+
+Ein Sweep läuft entlang der Leitlinie durch mehrere Skizzen („Zwischenprofile“). Skizzen, die ein Körper verwendet, sind markiert; vor dem Löschen kommt eine Warnung. Fenster lassen sich verschieben, die seitlichen Leisten in der Breite verstellen. „Projekt speichern“ fragt nur beim ersten Mal nach dem Ort.
+
+### Korrekturen
+
+Bei mehreren Bohrungsdurchmessern bleiben alle Bohrungen erhalten. Freiform-Schnitte aus der Abweichung hängen an gewölbten Teilen nicht mehr (rund eine Minute statt Stillstand).
+
+## 1.3.291 – Parametrisch zuerst, Formabweichung, Verformung animieren
+
+### KI-Strategie
+
+Ziel der KI ist immer ein sauberes, geschlossenes, parametrisches Bauteil: Skizzen mit Maßen, Extrusion oder Rotation, Bohrungen, Fasen und Verrundungen als Features. Freie Formen entstehen als NURBS-Flächen aus dem Scan und werden vom parametrischen Hüllkörper abgezogen. Vor dem Fertigmelden prüft die KI Körperart, Gültigkeit, bestimmte Skizzen und ob genau ein Bauteil übrig ist.
+
+### Prüfen und Bedienung
+
+„Formabweichung zeigen“ färbt den Scan gegen eine Grundform (Ebenheit, Rundheit) mit Formfehler und RMS. „Verformung animieren“ lässt den Scan zwischen CAD-Form und überhöhter Abweichung pendeln. Die Ansicht dreht sich um den Punkt unter dem Mauszeiger; der Farbbereich der Abweichung stellt sich selbst passend ein; „Best-Fit“ richtet bei markiertem Bereich nur daran aus.
+
 ## 1.3.290 – Grundform per Klick, Maussteuerung, Statusanzeige, Bericht kopieren
 
 ### Grundform per Klick

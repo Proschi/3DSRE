@@ -26,10 +26,10 @@ Die Testversion ist frei; die Vollversion wird über einen Freischalt-Code aktiv
 - **STL in CAD mit einem Klick:** „Automatisch umwandeln“ baut STL-Dateien aus CAD-Programmen als geschlossenen Körper aus exakten Ebenen, Zylindern, Kegeln, Kugeln und Verrundungen neu auf; Smart-Auswahl wählt ganze Flächen mit einem Klick
 - **Zylinderköpfe & Gussteile:** Ein-/Auslass-, Wasser- und Ölkanäle per Klick exakt aus dem Scan, mit Gabelungen und Übergängen, als glattes, nachträglich änderbares Kanalmodell
 - **Freiform & NURBS:** automatische Freiform mit Zieltoleranz, organische und hybride Teile automatisch (Freiform + exakte Planflächen und Bohrungen), randgetreue NURBS-Flächen, Flächentyp erkennen, Nähte angleichen, Übergang am Scan, Füllfläche, gezielt verfeinern, Zebra- und Krümmungsanalyse
-- **KI:** Autopilot baut das Teil selbstständig nach und prüft die Genauigkeit; Offline-KI erkennt Teiletyp (auch organisch und hybrid) und Flächenklassen und lernt aus Korrekturen
+- **KI:** baut parametrisch zuerst (Hüllkörper + NURBS-Schnitte, symmetrische Teile nur zur Hälfte bzw. zum Viertel), arbeitet in kleinen Schritten mit Kontrollen, speichert selbstständig; Bauplan, Konstruktionsabsicht und Notizen als Aufträge für die Zusammenarbeit; Offline-KI erkennt Teiletyp (auch organisch und hybrid) und Flächenklassen und lernt aus Korrekturen
 - **Spezialwerkzeuge:** Zahnrad, Keilwelle, Feder, Kugellager (DIN 625), Schrauben/Muttern (ISO 4017/4032), Rohteil mit Aufmaß, Trennebene, Wände verstärken, Rohr-Biegetabelle (LRA)
 - **Prüfen:** Abweichung Scan ↔ CAD (auch auf der Grafikkarte) mit Max/Min-Stelle, Kurzbericht in die Zwischenablage, Prüfplan, Erstmusterprüfbericht nach VDA 2 / PPAP, Verschleiß, Rund-/Planlauf, Toleranzkette, Kollision
-- **Bedienung:** Maustasten wie im gewohnten CAD-Programm, Tastenkürzel (Taste ?), Statusanzeige Bereit/Arbeitet/Fehler, Hinweis auf den nächsten Arbeitsschritt, Einheiten-Abfrage beim Laden, Oberfläche Deutsch/Englisch
+- **Bedienung:** verschiebbare Fenster, verstellbare Seitenleisten, Maustasten wie im gewohnten CAD-Programm, Tastenkürzel (Taste ?), Statusanzeige Bereit/Arbeitet/Fehler, Hinweis auf den nächsten Arbeitsschritt, Einheiten-Abfrage beim Laden, Oberfläche Deutsch/Englisch
 - **Leistung:** schwere Rechnungen im eigenen Kern-Prozess (Oberfläche bleibt bedienbar), optional Mehrkern-CAD-Kern, große Scans werden kantenerhaltend reduziert
 - **Export:** STEP, IGES, STL, 3MF, DXF, Zeichnungen (PDF), Konstruktionsverlauf für FreeCAD, SolidWorks, Inventor
 
@@ -49,6 +49,6 @@ Bitte über **[Issues](../../issues/new/choose)** – mit Version, Betriebssyste
 
 ## English
 
-3DSRE turns scan data (STL, PLY, OBJ, 3MF, OFF, point clouds XYZ/PTS/PTX/CSV) into exact CAD bodies and exports STEP, IGES or a feature history for common CAD systems. Highlights: one-click conversion of CAD-exported STL files into exact solids, fit primitives by click, cylinder-head channels from the scan, scan-vs-CAD deviation with reports, German and English user interface. Download the latest version from **[Releases](../../releases/latest)** (Windows, macOS Apple Silicon/Intel, Linux, Claude extension). The trial is free; the full version is activated with an unlock code.
+3DSRE turns scan data (STL, PLY, OBJ, 3MF, OFF, point clouds XYZ/PTS/PTX/CSV) into exact CAD bodies and exports STEP, IGES or a feature history for common CAD systems. Highlights: an AI that builds parametric solids first (with NURBS cuts and symmetry), one-click conversion of CAD-exported STL files into exact solids, fit primitives by click, cylinder-head channels from the scan, scan-vs-CAD deviation with reports, German and English user interface. Download the latest version from **[Releases](../../releases/latest)** (Windows, macOS Apple Silicon/Intel, Linux, Claude extension). The trial is free; the full version is activated with an unlock code.
 
 3DSRE is **proprietary software**. This repository contains downloads and documentation only, **no source code**. See [LICENSE.md](LICENSE.md). Please report bugs and ideas via [Issues](../../issues/new/choose).
