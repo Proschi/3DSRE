@@ -30,7 +30,7 @@ Die Testversion ist frei; die Vollversion wird über einen Freischalt-Code aktiv
 - **Spezialwerkzeuge:** Zahnrad, Keilwelle, Feder, Kugellager (DIN 625), Schrauben/Muttern (ISO 4017/4032), Rohteil mit Aufmaß, Trennebene, Wände verstärken, Rohr-Biegetabelle (LRA)
 - **Prüfen:** Abweichung Scan ↔ CAD (auch auf der Grafikkarte) mit Max/Min-Stelle, Kurzbericht in die Zwischenablage, Prüfplan, Erstmusterprüfbericht nach VDA 2 / PPAP, Verschleiß, Rund-/Planlauf, Toleranzkette, Kollision
 - **Bedienung:** verschiebbare Fenster, verstellbare Seitenleisten, Maustasten wie im gewohnten CAD-Programm, Tastenkürzel (Taste ?), Statusanzeige Bereit/Arbeitet/Fehler, Hinweis auf den nächsten Arbeitsschritt, Einheiten-Abfrage beim Laden, Oberfläche Deutsch/Englisch
-- **Leistung:** schwere Rechnungen im eigenen Kern-Prozess (Oberfläche bleibt bedienbar), optional Mehrkern-CAD-Kern, große Scans werden kantenerhaltend reduziert
+- **Leistung:** eigener nativer 64-Bit-Rechenkern für schwere Boolesche Operationen (alle Prozessorkerne, Zeitgrenze statt Einfrieren), schwere Rechnungen im eigenen Kern-Prozess (Oberfläche bleibt bedienbar), optional Mehrkern-CAD-Kern, große Scans werden kantenerhaltend reduziert
 - **Export:** STEP, IGES, STL, 3MF, DXF, Zeichnungen (PDF), Konstruktionsverlauf für FreeCAD, SolidWorks, Inventor
 
 Die App meldet neue Versionen von hier automatisch (Hinweis mit Download-Link).

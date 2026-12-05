@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.293 – Eigener nativer Rechenkern
+
+3DSRE bringt einen eigenen nativen Rechenkern mit (OpenCascade 7.8 als 64-Bit-Programm, alle Prozessorkerne, keine 2-GB-Grenze; Windows, macOS, Linux). Schwere Boolesche Operationen, vor allem mit Freiformflächen, laufen dort in einem eigenen Prozess mit Zeitgrenze – hängt eine Rechnung, wird sie abgebrochen, statt die App einzufrieren. FreeCAD wird dafür nicht mehr gebraucht. Doppelt symmetrische Teile baut die KI als Viertel und spiegelt zweimal; Bauplan und Konstruktionsabsicht stehen nebeneinander.
+
 ## 1.3.292 – Zusammenarbeit mit der KI, Parametrisch + NURBS, Symmetrie
 
 ### KI und Nutzer modellieren gemeinsam
