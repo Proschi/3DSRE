@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.295 – Radien, Fasen und Aufdicken im nativen Kern, vollständige Werkzeugliste
+
+Größere Verrundungen und Fasen sowie das Aufdicken und Versetzen von Freiformflächen rechnet der native Kern – mit Zeitgrenze, die Oberfläche bleibt bedienbar; bei Problemen übernimmt automatisch der eingebaute Kern. Die Claude-Erweiterung bezieht ihre Werkzeugliste immer aus der App (beim Bauen und live) und meldet Änderungen an Claude.
+
 ## 1.3.294 – Skizze auf dem zweiten Monitor, Befehlsleiste verschiebbar, schneller und stabiler
 
 Der Skizzen-Editor lässt sich in ein eigenes Fenster holen – bei zwei Monitoren automatisch auf den anderen Bildschirm, die 3D-Ansicht bleibt im Hauptfenster. Die Befehlsleiste lässt sich am Griff verschieben: frei schwebend oder oben bzw. unten angedockt. Bearbeitet die KI eine Skizze, wird der Körper erst am Ende neu berechnet, statt nach jedem Befehl. Der native Rechenkern läuft dauerhaft im Hintergrund und rechnet auch das Trimmen an Freiformflächen; unveränderte Abweichungsmessungen werden nicht wiederholt. Hängt die Oberfläche, bietet die App „Neu laden“ mit anschließender Wiederherstellung der letzten Sicherung an.
