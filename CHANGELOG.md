@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.297 – Korrekturen zu 1.3.296
+
+Der Lückenwächter markiert die gefundene Stelle als halbtransparenten Kasten in der Größe des betroffenen Bereichs statt als große Drahtkugel. Die Schräge einer Rippe ist eine einzige gerade Kante, die Rippenskizze besteht nur noch aus wenigen Elementen.
+
 ## 1.3.296 – Lückenwächter, parametrische Werkzeuge, Teile in Baugruppen einfügen
 
 Nach jedem Konstruktionsschritt der KI prüft 3DSRE, ob am CAD eine Lücke entstanden ist, wo der Scan Material hat (zu tiefer Schnitt, Spalt zwischen Features, fehlende Fläche) – der Schritt wird dann zurückgenommen, die Stelle markiert und die KI bekommt Ort, Größe und Hinweis. Neue Gruppe „Parametrisch“: Rippe, Formschräge an mehreren Flächen (Winkel und neutrale Ebene aus dem Scan), Radien/Bohrungen entfernen, Featurebaum aus umgewandelten oder importierten Körpern, Lippe/Nut für Gehäuse, Abhängigkeiten & Reparatur. In Baugruppen lassen sich Teile einfügen – STEP/IGES als exakte Körper oder ein neues, aktives Teil. Notizen werden mit Fadenkreuz-Marker genau auf Scan oder CAD gesetzt und rasten an Kanten ein.
