@@ -2,6 +2,10 @@
 
 Neueste Version zuerst. Ausführliche Hilfe zu jeder Funktion steht in der App unter Hilfe.
 
+## 1.3.296 – Lückenwächter, parametrische Werkzeuge, Teile in Baugruppen einfügen
+
+Nach jedem Konstruktionsschritt der KI prüft 3DSRE, ob am CAD eine Lücke entstanden ist, wo der Scan Material hat (zu tiefer Schnitt, Spalt zwischen Features, fehlende Fläche) – der Schritt wird dann zurückgenommen, die Stelle markiert und die KI bekommt Ort, Größe und Hinweis. Neue Gruppe „Parametrisch“: Rippe, Formschräge an mehreren Flächen (Winkel und neutrale Ebene aus dem Scan), Radien/Bohrungen entfernen, Featurebaum aus umgewandelten oder importierten Körpern, Lippe/Nut für Gehäuse, Abhängigkeiten & Reparatur. In Baugruppen lassen sich Teile einfügen – STEP/IGES als exakte Körper oder ein neues, aktives Teil. Notizen werden mit Fadenkreuz-Marker genau auf Scan oder CAD gesetzt und rasten an Kanten ein.
+
 ## 1.3.295 – Radien, Fasen und Aufdicken im nativen Kern, vollständige Werkzeugliste
 
 Größere Verrundungen und Fasen sowie das Aufdicken und Versetzen von Freiformflächen rechnet der native Kern – mit Zeitgrenze, die Oberfläche bleibt bedienbar; bei Problemen übernimmt automatisch der eingebaute Kern. Die Claude-Erweiterung bezieht ihre Werkzeugliste immer aus der App (beim Bauen und live) und meldet Änderungen an Claude.
